@@ -1,0 +1,924 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    width: 99vw;
+}
+.navi{
+    display: grid;
+    width: 99vw;
+    height: 10vh;
+    place-items: center;
+    grid-template-columns: 1000px 350px 350px 200px;
+}
+.logo_text{
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 200;
+    color: rgba(66, 66, 66, 1);
+}
+.logo{
+    display: grid;
+    place-items: center;
+    grid-template-columns: 82px 239px;
+
+}
+.number{
+    display: grid;
+    place-items: center;
+    grid-template-columns: 46px 211px;
+}
+.number_1{
+    font-family: "Montserrat", sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    color: rgba(66, 66, 66, 1);
+}
+.icon{
+    display: grid;
+    place-items: center;
+    grid-template-columns: 47px 46px;
+}
+.country{
+    display: grid;
+    place-items: center;
+    grid-template-columns: 50px 31px;
+}
+.line{
+    color: rgba(85, 166, 48, 0.5);
+}
+.about{
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+    color: rgba(66, 66, 66, 1);
+}
+.about_text{
+    display: grid;
+    place-items: center;
+    grid-template-columns: 300px 200px 200px 200px 200px 200px 200px 200px 200px;
+    height: 8vh;
+}
+.free{
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: rgba(66, 66, 66, 1);
+}
+.profession{
+    font-family: "Montserrat", sans-serif;
+    font-size: 65px;
+    font-weight: 700;
+    color: rgba(85, 166, 48, 1);
+}
+.invite{
+    color: rgba(66, 66, 66, 1);
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+.button_1{
+    background-color: rgba(85, 166, 48, 1);
+    color: rgba(255, 255, 255, 1);
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    width: 285px;
+    height: 60px;
+    font-family: "Montserrat", sans-serif;
+}
+.button_2{
+    background-color: rgba(85, 166, 48, 1);
+    color: rgba(85, 166, 48, 1);
+    border-width: 1px;
+    border-color: rgba(85, 166, 48, 1);
+    font-size: 18px;
+    font-weight: 600;
+    width: 285px;
+    height: 60px;
+    background-color: transparent;
+    font-family: "Montserrat", sans-serif;
+}
+.buttons{
+    display: grid;
+    place-items: baseline;
+    grid-template-columns: 300px 300px;
+    gap: 25px;
+}
+.sect_1{
+    background-color: rgba(236, 255, 235, 1);
+    height: 59vh;
+}
+.main_text{
+    display: grid;
+    place-items: center;
+    grid-template-columns: 1000px 477px;
+}
+.only_text{
+    display: grid;
+    grid-template-rows: 22px 171px 130px 100px;
+}
+.chislo{
+    color: rgba(85, 166, 48, 1);
+    font-size: 45px;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
+}
+.mini{
+    font-family: "Montserrat", sans-serif;
+    color: rgba(66, 66, 66, 1);
+    font-size: 23px;
+    font-weight: 400;
+    display: grid;
+    place-items: center;
+}
+.window{
+    width: 63vw;
+    height: 21vh;
+    display: grid;
+    grid-template-columns: repeat(4, 307px);
+    place-items: center;
+    position: relative;
+    bottom: 71px;
+    background-color: white;
+    box-shadow: 0 0 6px 0px rgba(0, 0, 0, 0.3);
+}
+.one{
+    display: grid;
+    place-items: center;
+}
+.window_1{
+    place-items: center;
+    display: grid;
+}
+
+.mini_text{
+    font-size: 35px;
+    font-weight: 600;
+    color: rgba(66, 66, 66, 1);
+    font-family: "Montserrat", sans-serif;
+}
+.kanul{
+    color: rgba(67, 64, 180, 1);
+    font-size: 30px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.may{
+    font-size: 20px;
+    color: rgba(66, 66, 66, 1);
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.but{
+    background-color: rgba(67, 64, 180, 1);
+    border-radius: 5%;
+    width: 166px;
+    height: 39px;
+    border: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.mini_text_2{
+    color: rgba(66, 66, 66, 1);
+    font-size: 15px;
+    font-weight: 300;
+    align-items: end;
+    display: grid;
+    font-family: "Montserrat", sans-serif;
+}
+.kurse{
+    display: grid;
+    width: 17vw;
+    height: 27vh;
+    place-items: end;
+}
+.kurse_text{
+    color: rgba(66, 66, 66, 1);
+    font-size: 35px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.reg{
+    background-color: rgba(67, 64, 180, 1);
+    width: 360px;
+    height: 58px;
+    border: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.pod{
+    background-color: rgba(83, 81, 196, 0.1);
+    width: 360px;
+    height: 58px;
+    border: none;
+    color: rgba(67, 64, 180, 1);
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.kanul_2{
+    color: rgba(85, 166, 48, 1);
+    font-size: 30px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.but_2{
+    background-color: rgba(85, 166, 48, 1);
+    border-radius: 5%;
+    width: 166px;
+    height: 39px;
+    border: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.reg_2{
+    background-color: rgba(85, 166, 48, 1);
+    width: 360px;
+    height: 58px;
+    border: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.pod_2{
+    background-color: rgba(236, 249, 235, 1);
+    width: 360px;
+    height: 58px;
+    border: none;
+    color: rgba(85, 166, 48, 1);
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.kanul_3{
+    color: rgba(29, 129, 149, 1);
+    font-size: 30px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.but_3{
+    background-color: rgba(0, 168, 150, 1);
+    border-radius: 5%;
+    width: 166px;
+    height: 39px;
+    border: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.reg_3{
+    background-color: rgba(0, 168, 150, 1);
+    width: 360px;
+    height: 58px;
+    border: none;
+    color: rgba(255, 255, 255, 1);
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.pod_3{
+    background-color: rgba(0, 168, 150, 0.1);
+    width: 360px;
+    height: 58px;
+    border: none;
+    color: rgba(0, 168, 150, 1);
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.mini_text{
+    color: rgba(66, 66, 66, 1);
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.mini_text_3{
+    display: grid;
+    place-items: center;
+    grid-template-columns: 237px 57px;
+}
+.mini_text_1{
+    display: grid;
+    place-items: center;
+    grid-template-columns: 237px 57px;
+}
+.kopki{
+    display: grid;
+}
+.obsh{
+    display: grid;
+    gap: 5vw;
+    grid-template-columns: 361px 361px 361px;
+}
+.sect_2{
+    display: grid;
+    place-items: center;
+    height: 104vh;
+    background-image: url(./lineback.png);
+    background-position: right top;
+    background-repeat: no-repeat;
+    background-size: 50%;
+}
+.first_card{
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    width: 360px;
+    height: 497px;
+    display: grid;
+    place-items: baseline;
+}
+.second_card{
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    width: 360px;
+    height: 497px;
+    display: grid;
+    place-items: baseline;
+}
+.third_card{
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    width: 360px;
+    height: 505px;
+    display: grid;
+    place-items: baseline;
+}
+.sector{
+    display: grid;
+    grid-template-rows: 78px 48px 27px;
+    place-content: center;
+    width: 12vw;
+}
+.opis{
+    display: grid;
+    grid-template-columns: 190px 138px;
+    place-items: center;
+}
+.mest{
+    color: rgba(66, 66, 66, 1);
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Montserrat", sans-serif;
+    display: grid;
+    grid-template-columns: 250px;
+    grid-template-rows: 38px;
+    place-items: center;
+}
+.sector_2{
+    /* display: grid;
+    place-items: center;
+    width: 10vw;
+    grid-template-columns: 381px;
+    grid-template-rows: 75px 44px 33px; */
+    display: grid;
+    grid-template-rows: 78px 48px 27px;
+    place-content: center;
+    grid-template-columns: 583px;
+    width: 33vw;
+}
+.sector_3{
+    display: grid;
+    grid-template-rows: 78px 48px 27px;
+    place-content: center;
+    grid-template-columns: 583px;
+    width: 33vw;
+}
+.green-dots{
+    display: grid;
+    grid-template-columns: repeat(4, 30px);
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.dot {
+    width: 12px;
+    height: 15px;
+    background-color: rgba(183, 236, 177, 1);
+    border-radius: 50%;
+}
+.sect_3{
+    height: 100vh;
+    display: grid;
+}
+.us{
+    color: rgba(133, 133, 133, 1);
+    font-size: 25px;
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+}
+.green_text{
+    color: rgba(85, 166, 48, 1);
+    font-size: 35px;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
+}
+.ved{
+    color: rgba(66, 66, 66, 1);
+    font-size: 35px;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
+}
+.opisan{
+    color: rgba(66, 66, 66, 1);
+    font-family: "Montserrat", sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+}
+.thintext{
+    color: rgba(85, 166, 48, 1);
+    font-size: 25px;
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+}
+.thin{
+    display: grid;
+    place-items: center;
+    grid-template-columns: 100px 147px;
+    justify-content: flex-end;
+}
+.onas{
+    display: grid;
+    grid-template-rows: 62px 33px 149px 286px 99px;
+}
+.tri{
+    display: grid;
+    grid-template-columns: 906px 459px;
+    place-items: self-end;
+    gap: 9vw;
+    height: 87vh;
+}
+.sect_4{
+    display: grid;
+    height: 80vh;
+}
+.pict{
+    display: grid;
+    grid-template-columns: 1194px 158px;
+    place-items: center;
+}
+.kosm{
+    display: grid;
+    justify-content: center;
+    width: 1889px;
+    place-items: center;
+    gap: 5vw;
+    grid-template-columns: 501px 180px 501px;
+}
+.sect_5{
+    height: 70vh;    
+}
+.vedem{
+    color: #55A630;
+    font-size: 70px;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
+}
+.mi{
+    color: #424242;
+    font-size: 25px;
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+}
+.stat{
+    background-color: rgba(85, 166, 48, 1);
+    color: rgba(255, 255, 255, 1);
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    width: 285px;
+    height: 60px;
+    font-family: "Montserrat", sans-serif;
+}
+.sect_5_1{
+    display: grid;
+    place-items: anchor-center;
+    grid-template-columns: 985px 733px;
+    justify-content: end;
+    height: 77vh;
+}
+.tekst{
+    display: grid;
+    place-items: baseline;
+    grid-template-rows: 156px 100px 167px 78px;
+}
+.sect_6{
+    display: grid;
+    height: 80vh;
+}
+.master{
+    color: #424242;
+    font-size: 35px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.mer{
+    color: #424242;
+    font-size: 25px;
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+}
+.novem{
+    color: #424242;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+}
+.ten{
+    color: #424242;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.trener{
+    color: #424242;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Montserrat", sans-serif;
+}
+.grn{
+    color: #424242;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+    background-color: #ECF9EB;
+    width: 199px;
+    height: 92px;
+    place-items: center;
+    text-align: center;
+}
+.arrow{
+    background-color: rgba(85, 166, 48, 1);
+    color: rgba(255, 255, 255, 1);
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    width: 200px;
+    height: 91px;
+    font-family: "Montserrat", sans-serif;
+}
+.sect_6_1{
+    display: grid;
+    grid-template-rows: 87px 43px;
+    place-items: center;
+}
+.vce{
+    display: grid;
+    grid-template-columns: 321px 200px;
+    place-items: baseline;
+    height: 21vh;
+}
+.obshee{
+    display: grid;
+    height: 43vh;
+    grid-template-rows: 223px;
+    place-items: center;
+    box-shadow: 0 0 6px 0px rgba(0, 0, 0, 0.3);
+}
+.vce{
+    display: grid;
+    grid-template-columns: 321px 200px;
+    place-items: baseline;
+    height: 21vh;
+}
+.podpisi{
+    display: grid;
+    place-items: baseline;
+    grid-gap: 11px;
+}
+.p{
+    display: grid;
+    width: 199px;
+}
+.obshee_2{
+    display: grid;
+    height: 43vh;
+    grid-template-rows: 223px;
+    place-items: center;
+    box-shadow: 0 0 6px 0px rgba(0, 0, 0, 0.3);
+}
+.vce_2{
+    display: grid;
+    grid-template-columns: 321px 200px;
+    place-items: baseline;
+    height: 21vh;
+}
+.podpisi_2{
+    display: grid;
+    place-items: baseline;
+    grid-gap: 4px;
+}
+.p_2{
+    display: grid;
+    width: 199px;
+}
+.novem_2{
+    color: #424242;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+}
+.ten_2{
+    color: #424242;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.trener_2{
+    color: #424242;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Montserrat", sans-serif;
+}
+.grn_2{
+    color: #424242;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+    background-color: #ECF9EB;
+    width: 199px;
+    height: 92px;
+    place-items: center;
+    text-align: center;
+}
+.arrow_2{
+    background-color: rgba(85, 166, 48, 1);
+    color: rgba(255, 255, 255, 1);
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    width: 199px;
+    height: 84px;
+    font-family: "Montserrat", sans-serif;
+}
+.dva{
+    display: grid;
+    grid-template-columns: 1157px 312px;
+    place-items: center;
+    height: 32vh;
+}
+.green-dots{
+    display: grid;
+    grid-template-columns: repeat(4, 30px);
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.dot {
+    width: 12px;
+    height: 15px;
+    background-color: rgba(183, 236, 177, 1);
+    border-radius: 50%;
+}
+.sect_7{
+    height: 60vh;
+}
+.why{
+    font-size: 35px;
+    color: rgba(66, 66, 66, 1);
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.whywe{
+    place-items: center;
+    height: 8vh;
+}
+.prepod{
+    font-size: 25px;
+    font-weight: 600;
+    color: rgba(66, 66, 66, 1);
+    font-family: "Montserrat", sans-serif;
+}
+.our{
+    font-size: 20px;
+    font-weight: 400;
+    color: rgba(66, 66, 66, 1);
+    font-family: "Montserrat", sans-serif;
+}
+.block_1{
+    box-shadow: 0 0 6px 0px rgba(0, 0, 0, 0.3);
+    background-image: url(01.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 27vh;
+    width: 18vw;
+}
+.ji{
+    display: grid;
+    grid-template-rows: 46px 49px;
+    place-items: baseline;
+}
+.block_2{
+    box-shadow: 0 0 6px 0px rgba(0, 0, 0, 0.3);
+    background-image: url(02.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 27vh;
+    width: 18vw;
+    background-color: rgba(183, 236, 177, 1);
+}
+.prepod_2{
+    font-size: 25px;
+    font-weight: 600;
+    color: rgba(66, 66, 66, 1);
+    font-family: "Montserrat", sans-serif;
+}
+.our_2{
+    font-size: 20px;
+    font-weight: 400;
+    color: rgba(66, 66, 66, 1);
+    font-family: "Montserrat", sans-serif;
+}
+.block_3{
+    box-shadow: 0 0 6px 0px rgba(0, 0, 0, 0.3);
+    background-image: url(03.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 27vh;
+    width: 18vw;;
+}
+.prepod_3{
+    font-size: 25px;
+    font-weight: 600;
+    color: rgba(66, 66, 66, 1);
+    font-family: "Montserrat", sans-serif;
+}
+.our_3{
+    font-size: 20px;
+    font-weight: 400;
+    color: rgba(66, 66, 66, 1);
+    font-family: "Montserrat", sans-serif;
+}
+.blocks{
+    display: grid;
+    grid-template-columns: 881px 182px 833px;
+    place-items: center;
+    height: 44vh;
+}
+.sect_8{
+    height: 80vh;
+}
+.spec_1{
+    font-size: 35px;
+    font-weight: 600;
+    color: rgba(66, 66, 66, 1);
+    font-family: "Montserrat", sans-serif;
+}
+.spec{
+    place-items: center;
+    height: 15vh;
+}
+.im{
+    display: grid;
+    grid-template-columns: 884px 28px 866px;
+    place-items: center;
+}
+.green-dots{
+    display: grid;
+    grid-template-columns: repeat(4, 30px);
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 24vh;
+}
+.dot {
+    width: 12px;
+    height: 15px;
+    background-color: rgba(183, 236, 177, 1);
+    border-radius: 50%;
+}
+.sect_9{
+    width: 99vw;
+    height: 70vh;
+    place-items: center;
+}
+.zakaz{
+    color: rgba(85, 166, 48, 1);
+    font-size: 30px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+.ost{
+    font-family: "Montserrat", sans-serif;
+    color: #424242;
+    font-size: 16px;
+    font-weight: 500;
+}
+.otp{
+    background-color: rgba(85, 166, 48, 1);
+    color: rgba(255, 255, 255, 1);
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    width: 18vw;
+    height: 6vh;
+    font-family: "Montserrat", sans-serif;
+}
+.ui{
+    border-color: rgba(85, 166, 48, 1);
+    width: 18vw;
+    height: 6vh;
+}
+.hh{
+    border-color: rgba(85, 166, 48, 1);
+    width: 18vw;
+    height: 6vh;
+}
+.inp{
+    box-shadow: 0 0 6px 0px rgba(0, 0, 0, 0.3);
+    width: 81vw;
+    height: 55vh;
+}
+.rr{
+    display: grid;
+    place-items: center;
+    grid-template-rows: 187px 120px 145px;
+}
+.pshka{
+    display: grid;
+    place-items: center;
+    grid-gap: 1vw;
+}
+.input_{
+    display: grid;
+    grid-template-rows: 72px;
+}
+.karta{
+    width: 50vw;
+    height: 54vh;
+}
+.foot{
+    width: 99vw;
+    height: 54vh;
+    display: grid;
+    grid-template-columns: 959px 946px;
+}
+.jxck{
+    color: rgba(255, 255, 255, 1);
+    font-size: 30px;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
+}
+.jkxd{
+    color: rgba(255, 255, 255, 1);
+    font-size: 25px;
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+}
+.po{
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Montserrat", sans-serif;
+    color: rgba(255, 255, 255, 1);
+}
+.polit_1{
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Montserrat", sans-serif;
+    color: rgba(255, 255, 255, 1);
+}
+.obo{
+    background-color: rgba(66, 66, 66, 1);
+    display: grid;
+    place-items: center;
+}
+.ft{
+    display: grid;
+    grid-template-rows: 59px 84px;
+    width: 686px;
+}
+.klo{
+    display: grid;
+    grid-template-columns: 227px 448px;
+    grid-gap: 13px;
+}
+.face{
+    display: grid;
+    place-items: baseline;
+    grid-template-columns: 66px 619px;
+    height: 80px;
+}
+.polit{
+    display: grid;
+    place-items: baseline;
+    grid-template-columns: 681px;
+}
+.uy{
+    display: grid;
+    width: 36vw;
+}
